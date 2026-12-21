@@ -1,0 +1,6 @@
+<Project>
+  <!-- Every version implements the shared interfaces in HttpClient.Common. -->
+  <ItemGroup>
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../Shared/HttpClient.Common/HttpClient.Common.csproj" />
+  </ItemGroup>
+</Project>
